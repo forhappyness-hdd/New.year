@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Happy New Year 2027, Sali Ji! ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fxCanvas"></canvas>
+
+<main id="app" class="app"></main>
+
+<!-- Funny No Popup using cat.jpg -->
+<div id="noModal" class="no-modal" aria-hidden="true">
+  <div class="no-card">
+    <p id="noTitle" class="no-title">NO?! 😼</p>
+    <div class="no-art">
+      <img src="./cat.jpg" alt="No?!" class="no-jpg">
+    </div>
+    <p id="noSub" class="no-sub">Treat deni padegi Sali Ji!</p>
+    <button type="button" id="noRetry" class="btn-gold">Try again 😄</button>
+  </div>
+</div>
+
+<!-- Floating Music Toggle -->
+<button type="button" id="musicBtn" class="music-fab" aria-label="Toggle music" title="Music">♫</button>
+<audio id="bgAudio" src="./audio/music.mp3" loop preload="metadata"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
